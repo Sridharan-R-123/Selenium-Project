@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Expense has Approved and Paid]]>
+    </line>
+    <line>
+      <![CDATA[Leave has been approvedApproved]]>
+    </line>
+    <line>
+      <![CDATA[Leave List contains sridharan R request]]>
+    </line>
+    <line>
+      <![CDATA[Leave has approved]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to expense report page successfully]]>
+    </line>
+    <line>
+      <![CDATA[employee is created]]>
+    </line>
+    <line>
+      <![CDATA[Employee deleted r741]]>
+    </line>
+    <line>
+      <![CDATA[Invalidusername or password error msg is displayed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-28T10:26:51 IST" name="Suite" finished-at="2025-10-28T10:30:54 IST" duration-ms="243124">
+    <groups>
+      <group name="system">
+        <method signature="EmployeeLoginTest.approveExpenseTest()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" name="approveExpenseTest" class="com.dolibarr.hrm.leavetest.EmployeeLoginTest"/>
+        <method signature="EmployeeLoginTest.cancelApproveLeave()[pri:1, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" name="cancelApproveLeave" class="com.dolibarr.hrm.leavetest.EmployeeLoginTest"/>
+        <method signature="EmployeeLoginTest.approveLeaveTest()[pri:3, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" name="approveLeaveTest" class="com.dolibarr.hrm.leavetest.EmployeeLoginTest"/>
+      </group> <!-- system -->
+      <group name="smoke">
+        <method signature="AdminLoginTest.invalidLogin()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" name="invalidLogin" class="com.dolibarr.hrm.employeetest.AdminLoginTest"/>
+        <method signature="MyDashboardTest.clickonMyDashboard()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" name="clickonMyDashboard" class="com.dolibarr.hrm.employeetest.MyDashboardTest"/>
+        <method signature="MyDashboardTest.myDashboardTest()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" name="myDashboardTest" class="com.dolibarr.hrm.employeetest.MyDashboardTest"/>
+      </group> <!-- smoke -->
+      <group name="integration">
+        <method signature="AdminLoginTest.createEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" name="createEmployeeTest" class="com.dolibarr.hrm.employeetest.AdminLoginTest"/>
+        <method signature="AdminLoginTest.deleteEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" name="deleteEmployeeTest" class="com.dolibarr.hrm.employeetest.AdminLoginTest"/>
+        <method signature="EmployeeLoginTest.createLeaveTest()[pri:2, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" name="createLeaveTest" class="com.dolibarr.hrm.leavetest.EmployeeLoginTest"/>
+      </group> <!-- integration -->
+    </groups>
+    <test started-at="2025-10-28T10:26:51 IST" name="Test" finished-at="2025-10-28T10:30:54 IST" duration-ms="243124">
+      <class name="com.dolibarr.hrm.leavetest.EmployeeLoginTest">
+        <test-method is-config="true" signature="beforeClasConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:26:51 IST" name="beforeClasConfig" finished-at="2025-10-28T10:26:52 IST" duration-ms="1596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClasConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:26:52 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:27:07 IST" duration-ms="15099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="approveExpenseTest()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:27:07 IST" name="approveExpenseTest" finished-at="2025-10-28T10:27:52 IST" duration-ms="44659" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Expense has Approved and Paid]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- approveExpenseTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:27:52 IST" name="afterMethodConfig" finished-at="2025-10-28T10:27:53 IST" duration-ms="830" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=approveExpenseTest status=SUCCESS method=EmployeeLoginTest.approveExpenseTest()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c] output=Expense has Approved and Paid]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:27:53 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:27:54 IST" duration-ms="1111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="cancelApproveLeave()[pri:1, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:27:54 IST" name="cancelApproveLeave" finished-at="2025-10-28T10:28:42 IST" duration-ms="47867" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leave has been approvedApproved]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- cancelApproveLeave -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:42 IST" name="afterMethodConfig" finished-at="2025-10-28T10:28:43 IST" duration-ms="1055" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cancelApproveLeave status=SUCCESS method=EmployeeLoginTest.cancelApproveLeave()[pri:1, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c] output=Leave has been approvedApproved]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:43 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:28:44 IST" duration-ms="985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="createLeaveTest()[pri:2, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:44 IST" name="createLeaveTest" finished-at="2025-10-28T10:28:52 IST" duration-ms="7640" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leave List contains sridharan R request]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createLeaveTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:52 IST" name="afterMethodConfig" finished-at="2025-10-28T10:28:54 IST" duration-ms="2824" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createLeaveTest status=SUCCESS method=EmployeeLoginTest.createLeaveTest()[pri:2, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c] output=Leave List contains sridharan R request]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:54 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:28:55 IST" duration-ms="973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="approveLeaveTest()[pri:3, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:28:55 IST" name="approveLeaveTest" finished-at="2025-10-28T10:29:20 IST" duration-ms="24152" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leave has approved]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- approveLeaveTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:29:20 IST" name="afterMethodConfig" finished-at="2025-10-28T10:29:21 IST" duration-ms="1216" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=approveLeaveTest status=SUCCESS method=EmployeeLoginTest.approveLeaveTest()[pri:3, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c] output=Leave has approved]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:com.dolibarr.hrm.leavetest.EmployeeLoginTest@15de0b3c]" started-at="2025-10-28T10:29:21 IST" name="afterClassConfig" finished-at="2025-10-28T10:29:21 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- com.dolibarr.hrm.leavetest.EmployeeLoginTest -->
+      <class name="com.dolibarr.hrm.employeetest.MyDashboardTest">
+        <test-method is-config="true" signature="beforeClasConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:21 IST" name="beforeClasConfig" finished-at="2025-10-28T10:29:22 IST" duration-ms="1058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClasConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:22 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:29:30 IST" duration-ms="8261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="clickonMyDashboard()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:30 IST" name="clickonMyDashboard" finished-at="2025-10-28T10:29:44 IST" duration-ms="13300" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Navigated to expense report page successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- clickonMyDashboard -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:44 IST" name="afterMethodConfig" finished-at="2025-10-28T10:29:45 IST" duration-ms="1294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickonMyDashboard status=SUCCESS method=MyDashboardTest.clickonMyDashboard()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37] output=Navigated to expense report page successfully]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:45 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:29:45 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="myDashboardTest()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:45 IST" name="myDashboardTest" finished-at="2025-10-28T10:29:49 IST" duration-ms="3671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myDashboardTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:49 IST" name="afterMethodConfig" finished-at="2025-10-28T10:29:51 IST" duration-ms="2381" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=myDashboardTest status=SUCCESS method=MyDashboardTest.myDashboardTest()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.MyDashboardTest@3bf7ca37]" started-at="2025-10-28T10:29:51 IST" name="afterClassConfig" finished-at="2025-10-28T10:29:52 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- com.dolibarr.hrm.employeetest.MyDashboardTest -->
+      <class name="com.dolibarr.hrm.employeetest.AdminLoginTest">
+        <test-method is-config="true" signature="beforeClasConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:29:52 IST" name="beforeClasConfig" finished-at="2025-10-28T10:29:53 IST" duration-ms="1064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClasConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:29:53 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:30:05 IST" duration-ms="12195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="createEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:05 IST" name="createEmployeeTest" finished-at="2025-10-28T10:30:26 IST" duration-ms="21572" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[employee is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createEmployeeTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:26 IST" name="afterMethodConfig" finished-at="2025-10-28T10:30:28 IST" duration-ms="1966" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=createEmployeeTest status=SUCCESS method=AdminLoginTest.createEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097] output=employee is created]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:28 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:30:30 IST" duration-ms="2012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="deleteEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:30 IST" name="deleteEmployeeTest" finished-at="2025-10-28T10:30:49 IST" duration-ms="18805" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Employee deleted r741]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteEmployeeTest -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:49 IST" name="afterMethodConfig" finished-at="2025-10-28T10:30:50 IST" duration-ms="788" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deleteEmployeeTest status=SUCCESS method=AdminLoginTest.deleteEmployeeTest()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097] output=Employee deleted r741]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:50 IST" name="beforeMethodConfig" finished-at="2025-10-28T10:30:50 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="invalidLogin()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:50 IST" name="invalidLogin" finished-at="2025-10-28T10:30:54 IST" duration-ms="3336" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Invalidusername or password error msg is displayed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="afterMethodConfig(org.testng.ITestResult)[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:54 IST" name="afterMethodConfig" finished-at="2025-10-28T10:30:54 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=AdminLoginTest.invalidLogin()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097] output=Invalidusername or password error msg is displayed]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:com.dolibarr.hrm.employeetest.AdminLoginTest@79079097]" started-at="2025-10-28T10:30:54 IST" name="afterClassConfig" finished-at="2025-10-28T10:30:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- com.dolibarr.hrm.employeetest.AdminLoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
